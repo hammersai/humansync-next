@@ -16,7 +16,7 @@
 ### 国内云盘分流
 
 - **baidu**：https://pan.baidu.com/s/1Lx-V9bsOPymwS1Em_AzrDg（提取码：`ub0s`）
-- **feishu**：https://my.feishu.cn/docx/RPyJdSRzNoM23rxKAFMc2FZGnbe
+- **feishu**：https://my.feishu.cn/docx/F7xxdgcpho2yQTxA0lDcpXPGnLb
 
 ## 更新日志 (`v3.3.4`)
 
